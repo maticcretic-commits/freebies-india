@@ -10,3 +10,8 @@
 Full list: [FREEBIES.md](FREEBIES.md) · Expired: [EXPIRED.md](EXPIRED.md)
 Verified-first, India. Aggregator codes UNVERIFIED until checkout-tested.
 Partner research (5/5) + daily refresh ~10:39 IST with GitHub digest.
+
+## Grab rule (owner order 15 Dec 2026)
+Anything genuinely worth it and free: grab/claim it immediately,
+no permission asked, then report what was claimed. Card, payment,
+OTP or identity steps still stop for the owner tap.
