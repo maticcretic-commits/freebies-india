@@ -6,7 +6,7 @@
 [AI & Software](categories/ai-software.md) · [Cloud & Hosting](categories/cloud-hosting.md) ·
 [Learning](categories/learning.md) · [Memberships](categories/memberships.md) ·
 [Telecom](categories/telecom.md) · [Bank & Cards](categories/bank-cards.md) ·
-[Travel](categories/travel.md)
+[Travel](categories/travel.md) · [OTT](categories/entertainment-ott.md) · [Health](categories/health-fitness.md) · [Student](categories/student-edu.md) · [Finance/UPI](categories/finance-upi.md)
 Full list: [FREEBIES.md](FREEBIES.md) · Expired: [EXPIRED.md](EXPIRED.md)
 Verified-first, India. Aggregator codes UNVERIFIED until checkout-tested.
 Partner research (5/5) + daily refresh ~10:39 IST with GitHub digest.
