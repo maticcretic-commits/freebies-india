@@ -4,3 +4,4 @@
 - ChatGPT Go free year: closed 21 Jan 2026
 - Lenskart old AFFL loot codes (Nov 2025): expired, tested by Nitesh 15 Dec
 - Google PhD/IndiaAI fellowship 2026 cycles closed
+- Canara Bank card Amazon 10% up to ₹1,750 on ₹5,000+: ended 15 Dec 2026
