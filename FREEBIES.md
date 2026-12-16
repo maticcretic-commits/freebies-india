@@ -1,9 +1,9 @@
-# Live list — checked 15 Dec 2026 (partner round 5/5 + web check)
+# Live list — checked 16 Dec 2026 (daily refresh)
 ## Grab first (expiring)
-- Canara Bank card Amazon 10% up to ₹1,750 on ₹5,000+ — ends 15 Dec 2026 tonight (Gemini; verify in cart)
 - Myntra End of Reason Sale 50-90% ends 20 Dec; codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout
 - Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio sale 50-90%
 - Flipkart GRWM 60-90% + 10% IDFC/IndusInd/PNB cards; Amazon Indian Bank card 10% up to ₹2,000 till 31 Dec, Christmas offer to 2 Jan 2027
+- Zepto QUICKSAVE200 / Blinkit PAYTMUPI / Swiggy codes — aggregator-listed 16 Dec, UNVERIFIED until checkout test, till 31 Dec stated
 - BOBCARD Swiggy BOBCARD75 / BOBCARD100 Fri-Sun till 27 Dec
 - Axis My Zone RuPay lifetime-free promo till 31 Dec 2026 (read T&C)
 - Lenskart Gold MAX 1yr free codes AFFLDPSR-EBAQQV-5WMRP (till 15 Jan 2027 stated), ₹49 fee, new users; 2yr ₹6,000 no fresh code, cart trick ₹200 with 2 glasses
