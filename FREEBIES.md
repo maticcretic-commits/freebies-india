@@ -1,5 +1,6 @@
-# Live list — checked 16 Dec 2026 (daily refresh)
+# Live list — checked 17 Dec 2026 (daily refresh)
 ## Grab first (expiring)
+- Amazon Pay Avengers flash 17 Dec 12pm first 3,000: aggregators claim 100% cashback up to ₹300 (pay first, cashback later, Movies/BookMyShow) — NOT verified on any official Amazon source 17 Dec morning; do not chase as verified
 - Myntra End of Reason Sale 50-90% ends 20 Dec; codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout
 - Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio sale 50-90%
 - Flipkart GRWM 60-90% + 10% IDFC/IndusInd/PNB cards; Amazon Indian Bank card 10% up to ₹2,000 till 31 Dec, Christmas offer to 2 Jan 2027
