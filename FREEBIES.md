@@ -1,6 +1,10 @@
-# Live list — checked 17 Dec 2026 (daily refresh)
+# Live list — checked 18 Dec 2026 (daily refresh)
 ## Grab first (expiring)
-- Amazon Pay Avengers flash 17 Dec 12pm first 3,000: aggregators claim 100% cashback up to ₹300 (pay first, cashback later, Movies/BookMyShow) — NOT verified on any official Amazon source 17 Dec morning; do not chase as verified
+- Myntra End of Reason Sale 50-90% ends 20 Dec (Myntra blog); code EORS5 extra 5% up to ₹150 exp 20 Dec — aggregator, UNVERIFIED, test at checkout
+- Flipkart GRWM Sale listed till 21 Dec (checked 17 Dec; one aggregator says 22 Dec — check app), 10% IDFC/IndusInd/PNB cards
+- Ajio Holiday Edit 40-80%; Bank of Baroda 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027 (aggregator-checked 18 Dec); Nykaa Christmas Gift Store, Kotak 10% up to ₹500 above ₹4,000
+- Amazon bank offers aggregator-checked 18 Dec 09:09 IST (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ (end not announced)
+- Swiggy FLAT300 verified 17 Dec Gurugram only (₹275 item free, ₹34 fees paid) — location/restaurant/account specific, in-app only
 - Myntra End of Reason Sale 50-90% ends 20 Dec; codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout
 - Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio sale 50-90%
 - Flipkart GRWM 60-90% + 10% IDFC/IndusInd/PNB cards; Amazon Indian Bank card 10% up to ₹2,000 till 31 Dec, Christmas offer to 2 Jan 2027
