@@ -1,10 +1,10 @@
-# Live list — checked 19 Dec 2026 (daily refresh)
+# Live list — checked 20 Dec 2026 (daily refresh)
 ## Grab first (expiring)
-- Myntra End of Reason Sale 50-90% ends 20 Dec 23:59; bank offer 10% on ₹3,500+ capped ₹500 full-swipe / ₹750 EMI (ICICI/Kotak; YES no EMI) per Myntra terms read 19 Dec; code EORS5 extra 5% up to ₹150 exp 20 Dec — aggregator, UNVERIFIED, test at checkout
+- Myntra End of Reason Sale 50-90% ends TONIGHT 20 Dec 23:59:59; bank offer 10% on ₹3,500+ capped ₹500 full-swipe / ₹750 EMI (ICICI/Kotak; YES no EMI) per Myntra terms read 19 Dec; code EORS5 extra 5% up to ₹150 exp 20 Dec — aggregator, UNVERIFIED, test at checkout
 - Ajio IDBI debit 10% up to ₹1,000 on ₹1,000+ till 31 Mar 2027, IDBI credit same till 31 Dec, RBL 10% up to ₹2,000 on ₹15,000+ till 31 Dec (RogerKart checked 19 Dec 07:06 IST, aggregator — verify at checkout)
 - Flipkart GRWM Sale listed till 21 Dec (checked 17 Dec; one aggregator says 22 Dec — check app), 10% IDFC/IndusInd/PNB cards
 - Ajio Holiday Edit 40-80%; Bank of Baroda 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027 (aggregator-checked 18 Dec); Nykaa Christmas Gift Store, Kotak 10% up to ₹500 above ₹4,000
-- Amazon bank offers aggregator-checked 18 Dec 09:09 IST (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ (end not announced)
+- Amazon bank offers aggregator-checked 20 Dec 08:41 IST (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Indian Bank 10% up to ₹2,000 till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ (end not announced); EMI-only till 31 Dec: AU 5% up to ₹10,000, IndusInd 10% up to ₹1,000, Kotak 7% up to ₹1,500, SBI Card 10% up to ₹1,000
 - Swiggy FLAT300 verified 17 Dec Gurugram only (₹275 item free, ₹34 fees paid) — location/restaurant/account specific, in-app only
 - Myntra End of Reason Sale 50-90% ends 20 Dec; codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout
 - Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio sale 50-90%
