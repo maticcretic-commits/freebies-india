@@ -1,15 +1,15 @@
-# Live list — checked 20 Dec 2026 (daily refresh)
+# Live list — checked 21 Dec 2026 (daily refresh)
 ## Grab first (expiring)
-- Myntra End of Reason Sale 50-90% ends TONIGHT 20 Dec 23:59:59; bank offer 10% on ₹3,500+ capped ₹500 full-swipe / ₹750 EMI (ICICI/Kotak; YES no EMI) per Myntra terms read 19 Dec; code EORS5 extra 5% up to ₹150 exp 20 Dec — aggregator, UNVERIFIED, test at checkout
-- Ajio IDBI debit 10% up to ₹1,000 on ₹1,000+ till 31 Mar 2027, IDBI credit same till 31 Dec, RBL 10% up to ₹2,000 on ₹15,000+ till 31 Dec (RogerKart checked 19 Dec 07:06 IST, aggregator — verify at checkout)
-- Flipkart GRWM Sale listed till 21 Dec (checked 17 Dec; one aggregator says 22 Dec — check app), 10% IDFC/IndusInd/PNB cards
-- Ajio Holiday Edit 40-80%; Bank of Baroda 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027 (aggregator-checked 18 Dec); Nykaa Christmas Gift Store, Kotak 10% up to ₹500 above ₹4,000
-- Amazon bank offers aggregator-checked 20 Dec 08:41 IST (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Indian Bank 10% up to ₹2,000 till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ (end not announced); EMI-only till 31 Dec: AU 5% up to ₹10,000, IndusInd 10% up to ₹1,000, Kotak 7% up to ₹1,500, SBI Card 10% up to ₹1,000
+- Flipkart GRWM Sale 60-90% listed till TODAY 21 Dec (checked 17 Dec; one aggregator says 22 Dec — check app), 10% IDFC/IndusInd/PNB cards
+- Ajio IDFC FIRST debit 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027 (RogerKart checked 21 Dec 09:41 IST, aggregator — verify at checkout); Ajio IDBI debit 10% up to ₹1,000 on ₹1,000+ till 31 Mar 2027, IDBI credit same till 31 Dec, RBL 10% up to ₹2,000 on ₹15,000+ till 31 Dec; Bank of Baroda 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027
+- Amazon bank offers aggregator-checked 21 Dec 09:41 IST (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Indian Bank 10% up to ₹2,000 till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ (end not announced); EMI-only till 31 Dec: AU 5% up to ₹10,000, IndusInd 10% up to ₹1,000, Kotak 5% up to ₹1,500 (corrected from 7% listed 20 Dec), SBI Card 10% up to ₹1,000; Scapia Federal EMI 5% up to ₹1,500 on ₹10,000+ (end not announced)
+- Federal Bank official: 7.5% instant discount on Amazon credit-card EMI, 16-31 Dec 2026 and 1-31 Jan 2027, category caps (federal.bank.in, read 21 Dec)
+- Swiggy SCANRED150 ₹150 off ₹499+ / SCANRED350 ₹350 off ₹1,499+ till 1 Jan 2027 11:59 AM — DesiDime aggregator, UNVERIFIED, select restaurants, in-app only
+- Blinkit Christmas Carnival scratch card on ₹199+ Christmas items, 15-25 Dec, redeem by 5 Jan 2027 — in-app purchase required (DesiDime, aggregator)
+- Myntra codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout; EORS sale ended 20 Dec (see EXPIRED.md)
+- Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio Holiday Edit 40-80%; Nykaa Christmas Gift Store, Kotak 10% up to ₹500 above ₹4,000
 - Swiggy FLAT300 verified 17 Dec Gurugram only (₹275 item free, ₹34 fees paid) — location/restaurant/account specific, in-app only
-- Myntra End of Reason Sale 50-90% ends 20 Dec; codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout
-- Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio sale 50-90%
-- Flipkart GRWM 60-90% + 10% IDFC/IndusInd/PNB cards; Amazon Indian Bank card 10% up to ₹2,000 till 31 Dec, Christmas offer to 2 Jan 2027
-- Zepto QUICKSAVE200 / Blinkit PAYTMUPI / Swiggy codes — aggregator-listed 16 Dec, UNVERIFIED until checkout test, till 31 Dec stated
+- Zepto QUICKSAVE200 / Blinkit PAYTMUPI / Swiggy codes — aggregator-listed, UNVERIFIED until checkout test, till 31 Dec stated
 - BOBCARD Swiggy BOBCARD75 / BOBCARD100 Fri-Sun till 27 Dec
 - Axis My Zone RuPay lifetime-free promo till 31 Dec 2026 (read T&C)
 - Lenskart Gold MAX 1yr free codes AFFLDPSR-EBAQQV-5WMRP (till 15 Jan 2027 stated), ₹49 fee, new users; 2yr ₹6,000 no fresh code, cart trick ₹200 with 2 glasses
