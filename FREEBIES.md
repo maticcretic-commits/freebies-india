@@ -1,8 +1,11 @@
-# Live list — checked 21 Dec 2026 (daily refresh)
+# Live list — checked 22 Dec 2026 (daily refresh)
 ## Grab first (expiring)
-- Flipkart GRWM Sale 60-90% listed till TODAY 21 Dec (checked 17 Dec; one aggregator says 22 Dec — check app), 10% IDFC/IndusInd/PNB cards
+- Flipkart GRWM Sale: most sources say ended 21 Dec 2026, a few say 22 Dec — check app today, do not assume live (checked 22 Dec); moved to EXPIRED.md
+- Swiggy Gourmet Triple Treat: ₹50/₹75/₹100 cashback on 1st/2nd/3rd gourmet orders ₹499+, 14-23 Dec 2026, cashback expires 48h after credit, redeem on ₹699+ (DesiDime aggregator, in-app only, checked 22 Dec)
+- SBI Visa debit grocery/food till 31 Dec 2026 (SBI/Visa T&Cs via aggregator, checked 22 Dec): Bigbasket 25% up to ₹500 on ₹1,499+ once; Blinkit 20% up to ₹300 on ₹1,200+ once; Swiggy Instamart 25% up to ₹300 on ₹999+; Zepto 25% up to ₹200 on ₹599+ monthly; Zomato ₹150 off ₹599+ monthly — variant-dependent, verify at checkout
+- Blinkit order ₹99+ may show Zomato ₹300 voucher (₹500+ orders) — DesiDime 21 Dec, comments say equivalent offer exists without it, not worth chasing
 - Ajio IDFC FIRST debit 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027 (RogerKart checked 21 Dec 09:41 IST, aggregator — verify at checkout); Ajio IDBI debit 10% up to ₹1,000 on ₹1,000+ till 31 Mar 2027, IDBI credit same till 31 Dec, RBL 10% up to ₹2,000 on ₹15,000+ till 31 Dec; Bank of Baroda 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027
-- Amazon bank offers aggregator-checked 21 Dec 09:41 IST (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Indian Bank 10% up to ₹2,000 till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ (end not announced); EMI-only till 31 Dec: AU 5% up to ₹10,000, IndusInd 10% up to ₹1,000, Kotak 5% up to ₹1,500 (corrected from 7% listed 20 Dec), SBI Card 10% up to ₹1,000; Scapia Federal EMI 5% up to ₹1,500 on ₹10,000+ (end not announced)
+- Amazon bank offers aggregator-checked 22 Dec 08:40 IST (RogerKart) (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Indian Bank 10% up to ₹2,000 till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ — CONFLICTING 22 Dec RogerKart pages (one says back, one says no longer listed), verify at checkout; EMI-only till 31 Dec: AU 5% up to ₹10,000, IndusInd 10% up to ₹1,000, Kotak 5% up to ₹1,500 (corrected from 7% listed 20 Dec), SBI Card 10% up to ₹1,000; Scapia Federal EMI 5% up to ₹1,500 on ₹10,000+ (end not announced)
 - Federal Bank official: 7.5% instant discount on Amazon credit-card EMI, 16-31 Dec 2026 and 1-31 Jan 2027, category caps (federal.bank.in, read 21 Dec)
 - Swiggy SCANRED150 ₹150 off ₹499+ / SCANRED350 ₹350 off ₹1,499+ till 1 Jan 2027 11:59 AM — DesiDime aggregator, UNVERIFIED, select restaurants, in-app only
 - Blinkit Christmas Carnival scratch card on ₹199+ Christmas items, 15-25 Dec, redeem by 5 Jan 2027 — in-app purchase required (DesiDime, aggregator)
