@@ -1,7 +1,6 @@
-# Live list — checked 22 Dec 2026 (daily refresh)
+# Live list — checked 23 Dec 2026 (daily refresh)
 ## Grab first (expiring)
-- Flipkart GRWM Sale: most sources say ended 21 Dec 2026, a few say 22 Dec — check app today, do not assume live (checked 22 Dec); moved to EXPIRED.md
-- Swiggy Gourmet Triple Treat: ₹50/₹75/₹100 cashback on 1st/2nd/3rd gourmet orders ₹499+, 14-23 Dec 2026, cashback expires 48h after credit, redeem on ₹699+ (DesiDime aggregator, in-app only, checked 22 Dec)
+- Swiggy Gourmet Triple Treat: ₹50/₹75/₹100 cashback on 1st/2nd/3rd gourmet orders ₹499+, 14-23 Dec 2026 — EXPIRING TODAY 23 Dec, cashback expires 48h after credit, redeem on ₹699+ (DesiDime aggregator, in-app only, checked 22 Dec; no fresh official confirmation 23 Dec)
 - SBI Visa debit grocery/food till 31 Dec 2026 (SBI/Visa T&Cs via aggregator, checked 22 Dec): Bigbasket 25% up to ₹500 on ₹1,499+ once; Blinkit 20% up to ₹300 on ₹1,200+ once; Swiggy Instamart 25% up to ₹300 on ₹999+; Zepto 25% up to ₹200 on ₹599+ monthly; Zomato ₹150 off ₹599+ monthly — variant-dependent, verify at checkout
 - Blinkit order ₹99+ may show Zomato ₹300 voucher (₹500+ orders) — DesiDime 21 Dec, comments say equivalent offer exists without it, not worth chasing
 - Ajio IDFC FIRST debit 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027 (RogerKart checked 21 Dec 09:41 IST, aggregator — verify at checkout); Ajio IDBI debit 10% up to ₹1,000 on ₹1,000+ till 31 Mar 2027, IDBI credit same till 31 Dec, RBL 10% up to ₹2,000 on ₹15,000+ till 31 Dec; Bank of Baroda 10% up to ₹1,000 on ₹3,000+ till 3 Jan 2027
@@ -9,6 +8,8 @@
 - Federal Bank official: 7.5% instant discount on Amazon credit-card EMI, 16-31 Dec 2026 and 1-31 Jan 2027, category caps (federal.bank.in, read 21 Dec)
 - Swiggy SCANRED150 ₹150 off ₹499+ / SCANRED350 ₹350 off ₹1,499+ till 1 Jan 2027 11:59 AM — DesiDime aggregator, UNVERIFIED, select restaurants, in-app only
 - Blinkit Christmas Carnival scratch card on ₹199+ Christmas items, 15-25 Dec, redeem by 5 Jan 2027 — in-app purchase required (DesiDime, aggregator)
+- Blinkit AMAZONPAY15 extra ₹15 cashback / MBKUPI ₹20 off UPI (GrabOn aggregator checked 23 Dec, stated till 31 Dec) — UNVERIFIED until checkout, in-app only; PAYTMUPI up to ₹200 cashback already listed below, still aggregator-stated till 31 Dec
+- Flipkart ZEROFEE code listed live 23 Dec (CompareToCoupon aggregator, re-checked ~5h before) — purpose/cap not stated there, UNVERIFIED, test at checkout only; Flipkart card issuers listed IDFC FIRST/HDFC/BoB
 - Myntra codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout; EORS sale ended 20 Dec (see EXPIRED.md)
 - Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio Holiday Edit 40-80%; Nykaa Christmas Gift Store, Kotak 10% up to ₹500 above ₹4,000
 - Swiggy FLAT300 verified 17 Dec Gurugram only (₹275 item free, ₹34 fees paid) — location/restaurant/account specific, in-app only
