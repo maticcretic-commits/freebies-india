@@ -9,3 +9,4 @@
 - Myntra End of Reason Sale 50-90% + bank offer 10% on ₹3,500+ capped ₹500/₹750 EMI: ended 20 Dec 2026 23:59:59
 - Flipkart GRWM Sale 60-90% + 10% IDFC/IndusInd/PNB cards: ended 21 Dec 2026 per most sources (a few said 22 Dec — check app 22 Dec only)
 - Swiggy Gourmet Triple Treat ₹50/₹75/₹100 cashback on gourmet orders ₹499+: ended 23 Dec 2026
+- Blinkit Christmas Carnival scratch card (₹199+ Christmas items): ended 25 Dec 2026, redeem by 5 Jan 2027
