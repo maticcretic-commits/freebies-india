@@ -1,7 +1,11 @@
-# Live list — checked 25 Dec 2026 (daily refresh)
+# Live list — checked 26 Dec 2026 (daily refresh)
 ## Grab first (expiring)
+- Amazon Payday Sale Christmas Edition 24-30 Dec 2026 (Gadgets360/Cashify 24-26 Dec): phone discounts + bank/exchange/No-Cost-EMI catches, verify final price; Flipkart Year End Sale till 30 Dec (Bigtricks 24 Dec aggregator)
+- Flipkart ICICI credit 10% up to ₹1,000 on ₹1,000+ till 29 Dec 2026 (RogerKart checked 26 Dec 07:07 IST aggregator — verify at checkout); Amazon Canara credit 10% up to ₹1,000 on ₹1,500+ now listed live again same check (end not announced)
+- CRED gift-card deals 26 Dec only (DesiDime 26 Dec aggregator): PVR Inox 2K at 22% off, Amazon Prime 12mo ₹1,499 card at 20% off, MakeMyTrip 10K at 7.5%, Swiggy 2K at 4%, Flipkart 3K at 3.5% — purchase required, in-app only
+- Swiggy Instamart ONECARD100: 50% up to ₹100 with OneCard, selected users (DesiDime updated 25 Dec) — UNVERIFIED, in-app only
 - Federal Bank credit-card 10X reward points 21-31 Dec 2026 when daily spend exceeds ₹10,000, plus merchant discounts incl. Blinkit/Swiggy/Zepto/BigBasket (CNBC-TV18 23 Dec, card-variant dependent, purchase required)
-- Ajio Final Countdown Sale expected from 26 Dec, up to 90% off (DesiDime expected-dates list checked 25 Dec — UNVERIFIED, confirm in app tomorrow)
+- Ajio sale live 26 Dec: 50-90% off 6K+ brands (GrabOn 26 Dec aggregator) + extra 10% ICICI credit stated — UNVERIFIED until checkout, confirm in app
 - Reliance Digital 'Gift of Joy' Christmas sale till 3 Jan 2027 (PRNewswire/TOI 23-24 Dec): up to 50% off select electronics, bank-card instant discount up to ₹15,000, exchange bonus up to ₹20,000, buy ₹15,000+ get flat 40% off 2nd select product — purchase + eligible card/exchange catches, verify model price in store/online before paying
 - Amazon Pay gift card ₹25 back on ₹50 eGift Card order, 19-31 Dec 2026 (DesiDime aggregator updated 24 Dec) — purchase required, not a free claim, in-app only, UNVERIFIED
 - Myntra NORETURNXOFF extra 30% off select styles (aggregator deals 24 Dec) — NON-RETURNABLE catch, UNVERIFIED until checkout
@@ -11,7 +15,6 @@
 - Amazon bank offers aggregator-checked 22 Dec 08:40 IST (RogerKart) (verify at checkout): HSBC Taj 20% up to ₹3,000 on ₹10,000+ till 31 Dec; Indian Bank 10% up to ₹2,000 till 31 Dec; Canara Bank credit 10% up to ₹1,000 on ₹1,500+ — CONFLICTING 22 Dec RogerKart pages (one says back, one says no longer listed), verify at checkout; EMI-only till 31 Dec: AU 5% up to ₹10,000, IndusInd 10% up to ₹1,000, Kotak 5% up to ₹1,500 (corrected from 7% listed 20 Dec), SBI Card 10% up to ₹1,000; Scapia Federal EMI 5% up to ₹1,500 on ₹10,000+ (end not announced)
 - Federal Bank official: 7.5% instant discount on Amazon credit-card EMI, 16-31 Dec 2026 and 1-31 Jan 2027, category caps (federal.bank.in, read 21 Dec)
 - Swiggy Scan Red (launched 23 Dec, Bigtricks aggregator checked 24 Dec): scan anything red in-app, up to 4 coupons — SCANRED150 ₹150 off ₹599+ (corrected from ₹499 listed 23 Dec) x2, SCANRED350 ₹350 off ₹1,499+ x2, till 1 Jan 2027, in-app only, UNVERIFIED until checkout
-- Blinkit Christmas Carnival scratch card on ₹199+ Christmas items, 15-25 Dec — ENDS TODAY 25 Dec, redeem by 5 Jan 2027 — in-app purchase required (DesiDime, aggregator)
 - Blinkit AMAZONPAY15 extra ₹15 cashback / MBKUPI ₹20 off UPI (GrabOn aggregator checked 23 Dec, stated till 31 Dec) — UNVERIFIED until checkout, in-app only; PAYTMUPI up to ₹200 cashback already listed below, still aggregator-stated till 31 Dec
 - Flipkart ZEROFEE code listed live 23 Dec (CompareToCoupon aggregator, re-checked ~5h before) — purpose/cap not stated there, UNVERIFIED, test at checkout only; Flipkart card issuers listed IDFC FIRST/HDFC/BoB
 - Myntra codes MYNTRA300 ₹300 first order (31 Dec), FIRSTBUY 20% first buy (28 Jan 2027), FIRSTESSENTIAL15 15% ₹1,000+ (30 Mar 2027) — aggregator-verified 4 Dec, test at checkout; EORS sale ended 20 Dec (see EXPIRED.md)
