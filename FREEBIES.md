@@ -1,8 +1,8 @@
-# Live list — checked 26 Dec 2026 (daily refresh)
+# Live list — checked 27 Dec 2026 (daily refresh)
 ## Grab first (expiring)
+- NEW 27 Dec (RogerKart checked 27 Dec 06:36 IST aggregator — verify at checkout): Amazon PNB debit 10% up to ₹1,000 on ₹1,500+ till 31 Dec; Flipkart SBI Card 5% cashback up to ₹4,000 on ₹100+ till 30 Dec; Kotak EMI listed back at 7% up to ₹1,500 on ₹10,000+ till 31 Dec (was corrected to 5% 20 Dec — aggregator conflict, checkout decides); Amazon Axis 10% up to ₹1,250 on ₹4,990+ till 31 Dec (Bigtricks 24 Dec aggregator, UNVERIFIED)
 - Amazon Payday Sale Christmas Edition 24-30 Dec 2026 (Gadgets360/Cashify 24-26 Dec): phone discounts + bank/exchange/No-Cost-EMI catches, verify final price; Flipkart Year End Sale till 30 Dec (Bigtricks 24 Dec aggregator)
 - Flipkart ICICI credit 10% up to ₹1,000 on ₹1,000+ till 29 Dec 2026 (RogerKart checked 26 Dec 07:07 IST aggregator — verify at checkout); Amazon Canara credit 10% up to ₹1,000 on ₹1,500+ now listed live again same check (end not announced)
-- CRED gift-card deals 26 Dec only (DesiDime 26 Dec aggregator): PVR Inox 2K at 22% off, Amazon Prime 12mo ₹1,499 card at 20% off, MakeMyTrip 10K at 7.5%, Swiggy 2K at 4%, Flipkart 3K at 3.5% — purchase required, in-app only
 - Swiggy Instamart ONECARD100: 50% up to ₹100 with OneCard, selected users (DesiDime updated 25 Dec) — UNVERIFIED, in-app only
 - Federal Bank credit-card 10X reward points 21-31 Dec 2026 when daily spend exceeds ₹10,000, plus merchant discounts incl. Blinkit/Swiggy/Zepto/BigBasket (CNBC-TV18 23 Dec, card-variant dependent, purchase required)
 - Ajio sale live 26 Dec: 50-90% off 6K+ brands (GrabOn 26 Dec aggregator) + extra 10% ICICI credit stated — UNVERIFIED until checkout, confirm in app
@@ -21,7 +21,7 @@
 - Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio Holiday Edit 40-80%; Nykaa Christmas Gift Store, Kotak 10% up to ₹500 above ₹4,000
 - Swiggy FLAT300 verified 17 Dec Gurugram only (₹275 item free, ₹34 fees paid) — location/restaurant/account specific, in-app only
 - Zepto QUICKSAVE200 / Blinkit PAYTMUPI / Swiggy codes — aggregator-listed, UNVERIFIED until checkout test, till 31 Dec stated
-- BOBCARD Swiggy BOBCARD75 / BOBCARD100 Fri-Sun till 27 Dec
+- BOBCARD Swiggy BOBCARD75 / BOBCARD100 Fri-Sun till 27 Dec — TODAY last day, in-app only
 - Axis My Zone RuPay lifetime-free promo till 31 Dec 2026 (read T&C)
 - Lenskart Gold MAX 1yr free codes AFFLDPSR-EBAQQV-5WMRP (till 15 Jan 2027 stated), ₹49 fee, new users; 2yr ₹6,000 no fresh code, cart trick ₹200 with 2 glasses
 - Google AI Plus student 1yr free claim by 31 Dec 2026, card + auto ₹399 (students only)
