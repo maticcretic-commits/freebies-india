@@ -1,5 +1,7 @@
-# Live list — checked 27 Dec 2026 (daily refresh)
+# Live list — checked 28 Dec 2026 (daily refresh)
 ## Grab first (expiring)
+- NEW 28 Dec (RogerKart checked 28 Dec 06:59 IST aggregator — verify at checkout): Flipkart Axis Bank credit 5% cashback up to ₹4,000 on ₹100+ till 15 Feb 2027; Federal Amazon EMI aggregator lists 7% up to ₹1,500 (official Federal page says 7.5% 16-31 Dec — official/checkout decides)
+- NEW 28 Dec official bank pages: IndusInd Flipkart credit EMI 10% up to ₹1,000 base (+ up to ₹3,250 bonus select) on ₹4,990+, 15-31 Dec; HDFC Amazon EASYEMI up to ₹3,500 till 31 Dec (eligible cards, purchase required)
 - NEW 27 Dec (RogerKart checked 27 Dec 06:36 IST aggregator — verify at checkout): Amazon PNB debit 10% up to ₹1,000 on ₹1,500+ till 31 Dec; Flipkart SBI Card 5% cashback up to ₹4,000 on ₹100+ till 30 Dec; Kotak EMI listed back at 7% up to ₹1,500 on ₹10,000+ till 31 Dec (was corrected to 5% 20 Dec — aggregator conflict, checkout decides); Amazon Axis 10% up to ₹1,250 on ₹4,990+ till 31 Dec (Bigtricks 24 Dec aggregator, UNVERIFIED)
 - Amazon Payday Sale Christmas Edition 24-30 Dec 2026 (Gadgets360/Cashify 24-26 Dec): phone discounts + bank/exchange/No-Cost-EMI catches, verify final price; Flipkart Year End Sale till 30 Dec (Bigtricks 24 Dec aggregator)
 - Flipkart ICICI credit 10% up to ₹1,000 on ₹1,000+ till 29 Dec 2026 (RogerKart checked 26 Dec 07:07 IST aggregator — verify at checkout); Amazon Canara credit 10% up to ₹1,000 on ₹1,500+ now listed live again same check (end not announced)
@@ -21,7 +23,6 @@
 - Ajio NEW30 flat 30% new users + Supercash (aggregator, test); Ajio Holiday Edit 40-80%; Nykaa Christmas Gift Store, Kotak 10% up to ₹500 above ₹4,000
 - Swiggy FLAT300 verified 17 Dec Gurugram only (₹275 item free, ₹34 fees paid) — location/restaurant/account specific, in-app only
 - Zepto QUICKSAVE200 / Blinkit PAYTMUPI / Swiggy codes — aggregator-listed, UNVERIFIED until checkout test, till 31 Dec stated
-- BOBCARD Swiggy BOBCARD75 / BOBCARD100 Fri-Sun till 27 Dec — TODAY last day, in-app only
 - Axis My Zone RuPay lifetime-free promo till 31 Dec 2026 (read T&C)
 - Lenskart Gold MAX 1yr free codes AFFLDPSR-EBAQQV-5WMRP (till 15 Jan 2027 stated), ₹49 fee, new users; 2yr ₹6,000 no fresh code, cart trick ₹200 with 2 glasses
 - Google AI Plus student 1yr free claim by 31 Dec 2026, card + auto ₹399 (students only)
