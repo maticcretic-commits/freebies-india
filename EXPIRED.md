@@ -11,3 +11,4 @@
 - Swiggy Gourmet Triple Treat ₹50/₹75/₹100 cashback on gourmet orders ₹499+: ended 23 Dec 2026
 - Blinkit Christmas Carnival scratch card (₹199+ Christmas items): ended 25 Dec 2026, redeem by 5 Jan 2027
 - CRED gift-card deals (PVR Inox 22%, Prime 12mo 20%, etc.): 26 Dec 2026 only, ended
+- BOBCARD Swiggy BOBCARD75 / BOBCARD100 Fri-Sun: ended 27 Dec 2026
