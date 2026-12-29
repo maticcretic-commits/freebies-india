@@ -1,5 +1,6 @@
-# Live list — checked 28 Dec 2026 (daily refresh)
+# Live list — checked 29 Dec 2026 (daily refresh)
 ## Grab first (expiring)
+- NEW 29 Dec check (RogerKart 29 Dec 06:53 IST aggregator): no new bank offer in the 18-offer table; Canara Amazon offer no longer listed there (conflicting 22 Dec — checkout decides). Bigtricks update 28 Dec (UNVERIFIED): Flipkart Year End Sale HDFC cards 10% instant discount on eligible orders till 30 Dec. EXPIRING TODAY 29 Dec: Flipkart ICICI credit 10% up to ₹1,000 on ₹1,000+ (below).
 - NEW 28 Dec (RogerKart checked 28 Dec 06:59 IST aggregator — verify at checkout): Flipkart Axis Bank credit 5% cashback up to ₹4,000 on ₹100+ till 15 Feb 2027; Federal Amazon EMI aggregator lists 7% up to ₹1,500 (official Federal page says 7.5% 16-31 Dec — official/checkout decides)
 - NEW 28 Dec official bank pages: IndusInd Flipkart credit EMI 10% up to ₹1,000 base (+ up to ₹3,250 bonus select) on ₹4,990+, 15-31 Dec; HDFC Amazon EASYEMI up to ₹3,500 till 31 Dec (eligible cards, purchase required)
 - NEW 27 Dec (RogerKart checked 27 Dec 06:36 IST aggregator — verify at checkout): Amazon PNB debit 10% up to ₹1,000 on ₹1,500+ till 31 Dec; Flipkart SBI Card 5% cashback up to ₹4,000 on ₹100+ till 30 Dec; Kotak EMI listed back at 7% up to ₹1,500 on ₹10,000+ till 31 Dec (was corrected to 5% 20 Dec — aggregator conflict, checkout decides); Amazon Axis 10% up to ₹1,250 on ₹4,990+ till 31 Dec (Bigtricks 24 Dec aggregator, UNVERIFIED)
