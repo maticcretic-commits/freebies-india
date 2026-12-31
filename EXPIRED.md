@@ -13,3 +13,5 @@
 - CRED gift-card deals (PVR Inox 22%, Prime 12mo 20%, etc.): 26 Dec 2026 only, ended
 - BOBCARD Swiggy BOBCARD75 / BOBCARD100 Fri-Sun: ended 27 Dec 2026
 - Flipkart ICICI credit 10% up to ₹1,000 on ₹1,000+: ended 29 Dec 2026 (RogerKart aggregator)
+- Flipkart SBI Card 5% cashback up to ₹4,000 on ₹100+: ended 30 Dec 2026 (RogerKart aggregator)
+- Flipkart Year End Sale and Amazon Payday Sale Christmas Edition: ended 30 Dec 2026 (aggregator)
