@@ -16,3 +16,4 @@
 - Flipkart SBI Card 5% cashback up to ₹4,000 on ₹100+: ended 30 Dec 2026 (RogerKart aggregator)
 - Flipkart Year End Sale and Amazon Payday Sale Christmas Edition: ended 30 Dec 2026 (aggregator)
 - Most Amazon/Ajio bank offers listed till 31 Dec 2026 (Indian Bank, PNB debit, HSBC Taj, AU/IndusInd/Kotak/SBI EMI, Ajio IDBI credit/RBL), SBI Visa grocery/food, Axis My Zone lifetime-free promo, Google AI Plus student claim, Tencent Hunyuan 1M tokens, Amazon Pay gift-card ₹25 back, Federal 10X points: ended 31 Dec 2026 (RogerKart 1 Jan table down to 8 offers)
+- Swiggy Scan Red coupons (SCANRED150/SCANRED350, in-app): ended 1 Jan 2027
